@@ -1,0 +1,1 @@
+H2 storage.  Useful for small deployments running reaper on a single node, self contained.
