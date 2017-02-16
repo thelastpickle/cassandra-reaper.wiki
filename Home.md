@@ -1,6 +1,6 @@
 * Overview
-* [Building](building.md)
-* [Installation](installation.md)
+* [Building](Building.md)
+* [Installation](Installation.md)
 * Backends
   * In Memory
   * Postgres
